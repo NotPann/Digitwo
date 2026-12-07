@@ -228,17 +228,6 @@ Base URL: `http://localhost:3000/api`
 
 ---
 
-## Contributors
-
-This project was developed as an academic assignment (AOL — Application Oriented Learning) for the Software Engineering course, Cyber Security program.
-
-| No | Name | Study Program | Field | Time Allocation | Task Description |
-|----|------|---------------|-------|------------------|-------------------|
-| 1 | Joy Tan | Cyber Security | Requirements Analysis & Logo | 12 hrs/week | User stories, data gathering, environment observation, logo design, reporting, GitHub, usability testing, bug fixing |
-| 2 | Nadya Roselani Bramanjaya | Cyber Security | Application Development & Bug Fixing | 18 hrs/week | Backend, frontend, wireframe, database design, API integration, usability testing, bug fixing, PPT & AOL presentation |
-
----
-
 ## License
 
 No license file is currently included. This project was developed as an academic Software Engineering (AOL) assignment and is intended for educational use. Add a `LICENSE` file to formalize usage terms.
